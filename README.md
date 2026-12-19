@@ -25,4 +25,3 @@ Each item also has a `TODO` comment in `index.html` showing where it goes.
 - Link preview image (Open Graph tags) so shared links show a thumbnail
 - Google Scholar link once you have a profile
 - Short dated News section above Research
-- Favicon (options in `favicon-options/`)
