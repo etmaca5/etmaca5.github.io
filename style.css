@@ -121,6 +121,14 @@ h2.in::after { transform: scaleX(1); }
   .photo img { max-width: 160px; }
   .pub { grid-template-columns: 1fr; gap: 14px; }
   .fig { max-width: 320px; }
-  .photos img { height: 160px; }
-  .logostrip { gap: 24px; }
+  /* soccer photos stay side by side */
+  .photos { flex-wrap: nowrap; gap: 10px; }
+  .photos img { height: 112px; }
+  /* all four logos on one line */
+  .logostrip { gap: 18px; flex-wrap: nowrap; }
+  .logostrip img { height: 17px; }
+  .logostrip img.tall { height: 30px; }
+  /* dates always sit under the company name */
+  .job-head { flex-direction: column; gap: 0; }
+  .when { font-size: 13px; }
 }

@@ -21,6 +21,8 @@ single-page sites many ML researchers use (for example Jon Barron's template), s
     python3 -m http.server 8000   # then open http://localhost:8000
 
 ## TODO
-- Add arXiv / paper links for each publication (the `<!-- paper -->` comments)
-- Add a Google Scholar link once you have a profile
-- Add a figure for each paper (see Files above)
+Each item also has a `TODO` comment in `index.html` showing where it goes.
+- Link preview image (Open Graph tags) so shared links show a thumbnail
+- Google Scholar link once you have a profile
+- Short dated News section above Research
+- Favicon (options in `favicon-options/`)
